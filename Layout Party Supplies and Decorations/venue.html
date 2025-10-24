@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <title>Venue</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* ------------card------------------ */
+
+        .cardFlx {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 45px;
+        }
+
+        .card img {
+            width: 430px;
+            height: 340px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+
+        .card {
+            font-size: 30px;
+        }
+
+        .star {
+            display: flex;
+            gap: 15px;
+            font-size: 35px;
+        }
+
+        .rating {
+            color: rgb(151, 149, 149);
+            font-weight: bolder;
+        }
+
+        @media (max-width: 1023px) {
+            .card img {
+                width: 350px;
+                height: 280px;
+            }
+
+            .card {
+                font-size: 25px;
+            }
+
+            .star {
+                gap: 12px;
+                font-size: 28px;
+            }
+
+            .rating {
+                font-size: 20px;
+            }
+        }
+
+        @media (max-width: 767px) {
+            .card img {
+                width: 250px;
+                height: 200px;
+            }
+
+            .card {
+                font-size: 20px;
+                text-align: center;
+            }
+
+            .star {
+                gap: 8px;
+                font-size: 20px;
+            }
+
+            .rating {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- -------------NavBar------------------ -->
+    <nav>
+
+        <div class="logo">
+            <img src="image/logo.png" alt="" width="190">
+        </div>
+
+        <div class="navLinks">
+
+            <a href="index.html">Home</a>
+            <a href="venue.html" class="active">Venue</a>
+            <a href="suppliers.html">Suppliers</a>
+            <a href="media.html">Media</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="login.html">Login</a>
+            <a href="signup.html">Sign Up</a>
+
+        </div>
+    </nav>
+
+    <br>
+
+
+
+    <!-- ----------------------Image------------------- -->
+    <div class="abt1">
+        <img src="image/image 17 (1).png" alt="">
+    </div>
+
+    <div class="imgtext1">
+        <h1>Your Wedding, Your Way</h1>
+    </div>
+    <br>
+
+    <!-- dropdown -->
+
+    <div class="dropdown-container">
+        <div class="dropdown">
+            <select>
+                <div class="category">
+                    <option selected disabled>Select Category</option>
+                    <option>Decorators</option>
+                    <option>Venue Planners</option>
+                    <option>Choreographers</option>
+                    <option>Makeup Artist</option>
+                    <option>Bar Services</option>
+                    <option>Designers</option>
+                    <option>Celebrant</option>
+                    <option>Honeymoon</option>
+                    <option>Photographer</option>
+                    <option>Videographer</option>
+                </div>
+            </select>
+        </div>
+
+        <div class="dropdown">
+            <select>
+                <div class="category">
+                    <option selected disabled>Select Location</option>
+                    <option>Chennai</option>
+                    <option>Mumbai</option>
+                    <option>Madurai</option>
+                    <option>Delhi</option>
+                    <option>Dubai</option>
+                    <option>KanyaKumari</option>
+                    <option>Tirunelveli</option>
+                    <option>Bangalore</option>
+                    <option>Tiruvananthapuram</option>
+                    <option>Kochi</option>
+                </div>
+            </select>
+        </div>
+
+        <button>Search</button>
+    </div>
+
+    <!-- ----------------dropdown2------------------- -->
+
+    <div class="dropFlx">
+
+        <div class="drops">
+            <select>
+                <div class="category1">
+                    <option selected disabled>No.of Guests</option>
+                    <option>100 and Above</option>
+                    <option>500 and Above</option>
+                    <option>1000 and Above</option>
+                    <option>1500 and Above</option>
+                </div>
+            </select>
+        </div>
+
+        <div class="drops">
+            <select>
+                <div class="category1">
+                    <option selected disabled>Venue Type</option>
+                    <option>House of Worship</option>
+                    <option>Parks</option>
+                    <option>Farmhouses</option>
+                    <option>Hotels</option>
+                    <option>Country club</option>
+                    <option>Clubs</option>
+                    <option>Barns</option>
+                    <option>Restaurants</option>
+                </div>
+            </select>
+        </div>
+
+        <div class="drops">
+            <select>
+                <div class="category1">
+                    <option selected disabled>No.of Guests</option>
+                    <option>indoor</option>
+                    <option>Outdoor</option>
+                    <option>Lawn</option>
+
+                </div>
+            </select>
+        </div>
+
+        <div class="drops">
+            <select>
+                <div class="category1">
+                    <option selected disabled>Rating</option>
+                    <option>5★Rating</option>
+                    <option>4★Rating</option>
+                    <option>3★Rating</option>
+                    <option>2★Rating</option>
+                    <option>1★Rating</option>
+
+                </div>
+            </select>
+        </div>
+
+        <div class="search">
+            <p>Search</p>
+        </div>
+
+    </div>
+    <br><br>
+    <!-- ----------------categories------------------- -->
+
+    <div class="categories">
+        <h2>Wedding Venues</h2>
+        <p>View All(22)</p>
+    </div>
+    <br><br>
+
+    <!-- cardFlx -->
+
+    <div class="cardFlx">
+        <!-- 1 -->
+        <div class="card">
+
+            <img src="image/Rectangle 61.png" alt=""><br>
+            <p>ASD Venue , Chennai</p>
+            <div class="star">
+                <p>★★★★★</p>
+                <p class="rating">5 (22)</p>
+            </div>
+            <p>Upto 500 Guests</p>
+        </div>
+
+        <!-- 2 -->
+        <div class="card">
+
+            <img src="image/Rectangle 62.png" alt=""><br>
+            <p>CVY Venue , Chennai</p>
+            <div class="star">
+                <p>★★★★★</p>
+                <p class="rating">5 (22)</p>
+            </div>
+            <p>Upto 500 Guests</p>
+        </div>
+
+        <!-- 3 -->
+        <div class="card">
+
+            <img src="image/Rectangle 63.png" alt=""><br>
+            <p>KLN Venue , Chennai</p>
+            <div class="star">
+                <p>★★★★★</p>
+                <p class="rating">5 (22)</p>
+            </div>
+            <p>Upto 500 Guests</p>
+        </div>
+
+        <!-- 4 -->
+        <div class="card">
+
+            <img src="image/Rectangle 64.png" alt=""><br>
+            <p>EC RESORT, Kanniy kumari</p>
+            <div class="star">
+                <p>★★★★★</p>
+                <p class="rating">5 (22)</p>
+            </div>
+            <p>Upto 500 Guests</p>
+        </div>
+
+        <!-- 5 -->
+        <div class="card">
+
+            <img src="image/Rectangle 6-4.png" alt=""><br>
+            <p>FGT RESORT, Madurai</p>
+            <div class="star">
+                <p>★★★★★</p>
+                <p class="rating">5 (22)</p>
+            </div>
+            <p>Upto 500 Guests</p>
+        </div>
+
+        <!-- 6 -->
+        <div class="card">
+
+            <img src="image/Rectangle 6-5.png" alt=""><br>
+            <p>LO RESORT, Madurai</p>
+            <div class="star">
+                <p>★★★★★</p>
+                <p class="rating">5 (22)</p>
+            </div>
+            <p>Upto 500 Guests</p>
+        </div>
+
+        <!-- 7 -->
+        <div class="card">
+
+            <img src="image/Rectangle 6-6.png" alt=""><br>
+            <p>REM RESORT, Mumbai</p>
+            <div class="star">
+                <p>★★★★★</p>
+                <p class="rating">5 (22)</p>
+            </div>
+            <p>Upto 500 Guests</p>
+        </div>
+
+        <!-- 8 -->
+        <div class="card">
+
+            <img src="image/Rectangle 6-7.png" alt=""><br>
+            <p>VBG RESORT, Mumbai</p>
+            <div class="star">
+                <p>★★★★★</p>
+                <p class="rating">5 (22)</p>
+            </div>
+            <p>Upto 500 Guests</p>
+        </div>
+
+        <!-- 9 -->
+        <div class="card">
+
+            <img src="image/Rectangle 6-8.png" alt=""><br>
+            <p>MNB RESORT, <b>Dubai</b></p>
+            <div class="star">
+                <p>★★★★★</p>
+                <p class="rating">5 (22)</p>
+            </div>
+            <p>Upto 500 Guests</p>
+        </div>
+
+        <!-- 10 -->
+        <div class="card">
+
+            <img src="image/Rectangle 63.png" alt=""><br>
+            <p>LOE RESORT, Delhi</p>
+            <div class="star">
+                <p>★★★★★</p>
+                <p class="rating">5 (22)</p>
+            </div>
+            <p>Upto 500 Guests</p>
+        </div>
+
+        <!-- 11 -->
+        <div class="card">
+
+            <img src="image/Rectangle 6-9.png" alt=""><br>
+            <p>SIM RESORT, Chennai</p>
+            <div class="star">
+                <p>★★★★★</p>
+                <p class="rating">5 (22)</p>
+            </div>
+            <p>Upto 500 Guests</p>
+        </div>
+
+        <!-- 12-->
+        <div class="card">
+
+            <img src="image/Rectangle 6-10.png" alt=""><br>
+            <p>SFF RESORT, <b>Dubai</b></p>
+            <div class="star">
+                <p>★★★★★</p>
+                <p class="rating">5 (22)</p>
+            </div>
+            <p>Upto 500 Guests</p>
+        </div>
+
+    </div>
+
+
+
+
+    <br><br>
+    <!-- ------------dreams--------------- -->
+    <div class="dreams">
+
+        <img src="image/image2(1).png" alt="">
+
+        <div>
+            <h2>Your Dreams, Our Dreams...</h2><br>
+            <p>The "best" wedding photography <br>style is subjective and depends on <br>the couple's preferneces</p>
+            <br><br><br>
+
+            <p class="view">view</p>
+        </div>
+    </div>
+
+    <br><br>
+
+    <!-- /* --------Footer------------- */ -->
+
+    <footer>
+
+        <div class="foots">
+
+            <div>
+                <a href="index.html" class="footBrand">
+                    <img src="image/footlogo.png" alt="" width="150">
+                </a>
+                <br><br><br>
+
+                <p class="media"><b>Social Media</b></p>
+
+                <div class="social">
+                    <img src="image/fb.png" alt="fb" width="20">
+                    <img src="image/twitter.png" alt="twit" width="20">
+                    <img src="image/linkin.png" alt="linkin" width="20">
+                    <img src="image/insta.png" alt="insta" width="20">
+                </div>
+            </div>
+
+            <div class="footLinks">
+
+                <div>
+                    <h2>Venues</h2><br>
+                    <p>Chennai</p>
+                    <p>Mumbai</p>
+                    <p>Dubai</p>
+                    <p>Delhi</p>
+                    <p>Madurai</p>
+                    <p>KanyaKumari</p>
+                </div>
+
+                <div>
+                    <h2>Suppliers</h2><br>
+                    <p>Photographers</p>
+                    <p>Decorators</p>
+                    <p>Venues Planner</p>
+                    <p>Choreagraphers</p>
+                    <p>Designers</p>
+                    <p>Makeup Artists</p>
+                </div>
+
+                <div>
+                    <h2>Quick Links</h2><br>
+                    <p>About Us</p>
+                    <p>Careers</p>
+                    <p>Contact Us</p>
+                    <p>Privacy Policy</p>
+                    <p>Terms &</p>
+                    <p>Conditions</p>
+                </div>
+
+                <div>
+                    <h2>Newsletter</h2><br>
+                    <p>Subscribe To Get Latest</p>
+                    <p>Media Updates</p><br>
+                    <a href="whatsapp.html" class="livechat">Live Chat</a>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="love">
+            <p style="color: rgb(147, 143, 143);">Made with love by</p>
+            <p><u>thecreation.design</u></p>
+        </div>
+    </footer>
+
+    <br>
+
+    <!-- ----------------Pagenumber------------------- -->
+
+    <div class="sticky">
+
+        <div class="page">
+            <a class="left" href="index.html">‹</a>
+            <p>|</p><a class="left" href="suppliers.html">›</a>
+        </div>
+
+    </div>
+
+
+    <br>
+
+</body>
+
+</html>

@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .abt img {
+            display: block;
+            margin: auto;
+            width: 100%;
+            position: relative;
+        }
+
+        .imgtext {
+            position: absolute;
+            top: 280px;
+            right: 400px;
+
+            color: white;
+            text-align: center;
+            font-size: 40px;
+        }
+
+        .dreams {
+            display: flex;
+            justify-content: center;
+            font-size: 25px;
+            gap: 100px;
+            padding: 50px;
+
+            background-color: rgb(246, 245, 245);
+            border: 2px solid black;
+            height: 500px;
+            width: 1300px;
+            margin: auto;
+        }
+
+        .view {
+            background-color: lightgrey;
+            text-align: center;
+            padding: 10px;
+            width: 230px;
+            float: right;
+            font-weight: 500;
+        }
+
+        @media (max-width: 1023px) {
+            .imgtext {
+                top: 200px;
+                right: 200px;
+                font-size: 32px;
+            }
+
+            .dreams {
+                flex-direction: column;
+                align-items: center;
+                gap: 50px;
+                width: 90%;
+                height: auto;
+                font-size: 22px;
+                padding: 40px 20px;
+            }
+
+            .view {
+                width: 200px;
+                float: none;
+                font-size: 18px;
+            }
+        }
+
+        @media (max-width: 767px) {
+            .imgtext {
+                top: 150px;
+                right: 10px;
+                left: 10px;
+                font-size: 24px;
+                text-align: center;
+                width: auto;
+            }
+
+            .dreams {
+                gap: 30px;
+                width: 95%;
+                font-size: 18px;
+                padding: 30px 15px;
+            }
+
+            .view {
+                width: 180px;
+                font-size: 16px;
+            }
+        }
+
+
+        /* ...............contactFlx................. */
+
+        .contactFlx {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 80px;
+        }
+
+        .contact h1 {
+            font-size: 40px;
+        }
+
+        .contact label {
+            font-size: 20px;
+        }
+
+        .contact input {
+            font-size: 20px;
+            width: 570px;
+            padding: 20px;
+            margin-bottom: 30px;
+            border-radius: 10px;
+            border: 2px solid lightgray;
+        }
+
+        .contact textarea {
+            width: 570px;
+            padding: 20px;
+            height: 350px;
+            border-radius: 10px;
+            font-size: 20px;
+            color: rgb(131, 129, 129);
+            border: 2px solid lightgray;
+        }
+
+        .contact ::placeholder {
+            font-size: 20px;
+        }
+
+        .submit {
+            border-radius: 10px;
+            font-size: 20px;
+            color: white;
+            background-color: rgb(193, 186, 186);
+            border: 1px solid black;
+            padding: 20px;
+            text-align: center;
+
+            margin-top: 30px;
+            width: 570px;
+        }
+
+        .vendor {
+            font-size: 22px;
+
+        }
+
+        @media (max-width: 1023px) {
+
+            .contact input,
+            .contact textarea,
+            .submit {
+                width: 400px;
+                font-size: 18px;
+                padding: 15px;
+            }
+
+            .contact h1 {
+                font-size: 32px;
+            }
+
+            .contact label {
+                font-size: 18px;
+            }
+
+            .vendor {
+                font-size: 20px;
+            }
+
+            .contactFlx {
+                gap: 40px;
+            }
+        }
+
+        @media (max-width: 767px) {
+
+            .contact input,
+            .contact textarea,
+            .submit {
+                width: 90%;
+                font-size: 16px;
+                padding: 12px;
+            }
+
+            .contact h1 {
+                font-size: 28px;
+                text-align: center;
+            }
+
+            .contact label {
+                font-size: 16px;
+            }
+
+            .vendor {
+                font-size: 18px;
+                text-align: center;
+            }
+
+            .contactFlx {
+                flex-direction: column;
+                gap: 20px;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- -------------NavBar------------------ -->
+    <nav>
+
+        <div class="logo">
+            <img src="image/logo.png" alt="" width="190">
+        </div>
+
+        <div class="navLinks">
+
+            <a href="index.html">Home</a>
+            <a href="venue.html">Venue</a>
+            <a href="suppliers.html">Suppliers</a>
+            <a href="media.html">Media</a>
+            <a href="about.html">About</a>
+            <a href="contact.html" class="active">Contact Us</a>
+            <a href="login.html">Login</a>
+            <a href="signup.html">Sign Up</a>
+
+        </div>
+    </nav>
+    <br>
+    <!-- ----------------------Image------------------- -->
+    <div class="abt">
+        <img src="image/image 5.png" alt="">
+    </div>
+
+    <div class="imgtext">
+        <h1>We Bring <br>dream weddings <br>to life!</h1>
+    </div>
+    <br><br>
+    <!-- ----------------contact------------------- -->
+
+    <div class="contactFlx">
+
+        <div class="contact">
+
+            <h1>Say Hello!</h1><br>
+
+            <label for="">Full Name</label><br>
+            <input type="text" placeholder="Enter Name"><br>
+
+            <label for="">Contact Number</label><br>
+            <input type="text" placeholder="Contact Number"><br>
+
+            <label for="">Email Address</label><br>
+            <input type="text" placeholder="Email Address"><br>
+
+            <label for="">Message</label><br>
+            <textarea>Enter Your Message</textarea><br>
+
+            <p class="submit">Submit</p>
+        </div>
+
+        <div class="vendor">
+
+            <h2>Vendors</h2>
+            <p>If you are a registered vendor or a business looking to <br>
+                promote your brand on our portal, please send in <br>
+                Your queries at <u>vendors@company.com</u>
+            </p><br>
+
+            <h2>Marketing Collaborations</h2>
+            <p>For brand Collaborations - sponsored content, social <br>
+                media activations etc., please write into <br>
+                <u>partnerships@company.com</u>
+            </p><br>
+
+            <h2>Wedding Submissions</h2>
+            <p>
+                <Company Name></Company> features wedding across cultures, <br>
+                styles and budgets. To submit your wedding, kindly <br>
+                email us 15-20 photos at <u>submissions@company.com</u>
+            </p><br>
+
+            <h2>Careers</h2>
+            <p>We are a team of passionate yound minds looking to <br>
+                reinvent the wedding space. Place check your careers <br>
+                page for current openings and email us at <br>
+                <u>hr@company.com</u>
+            </p><br>
+
+            <h2>Customers</h2>
+            <p>We love to hear from our precious users. For any <br>
+                feedback or queries simply write into <br>
+                info@company.coma</p>
+        </div>
+
+    </div>
+
+    <br><br><br>
+
+    <div class="dreams">
+
+        <img src="image/image 10.png" alt="">
+
+        <div>
+            <h2>Your Dreams, Our Dreams...</h2><br>
+            <p>We love to hear from our precious users. <br>
+                For any feedback or queries simply write <br> in to...</p>
+            <br><br><br>
+
+            <p class="view">view</p>
+        </div>
+
+
+
+    </div>
+
+    <br><br>
+    <!-- /* --------Footer------------- */ -->
+
+    <footer>
+
+        <div class="foots">
+
+            <div>
+                <a href="index.html" class="footBrand">
+                    <img src="image/footlogo.png" alt="" width="150">
+                </a>
+                <br><br><br>
+
+                <p class="media"><b>Social Media</b></p>
+
+                <div class="social">
+                    <img src="image/fb.png" alt="fb" width="20">
+                    <img src="image/twitter.png" alt="twit" width="20">
+                    <img src="image/linkin.png" alt="linkin" width="20">
+                    <img src="image/insta.png" alt="insta" width="20">
+                </div>
+            </div>
+
+            <div class="footLinks">
+
+                <div>
+                    <h2>Venues</h2><br>
+                    <p>Chennai</p>
+                    <p>Mumbai</p>
+                    <p>Dubai</p>
+                    <p>Delhi</p>
+                    <p>Madurai</p>
+                    <p>KanyaKumari</p>
+                </div>
+
+                <div>
+                    <h2>Suppliers</h2><br>
+                    <p>Photographers</p>
+                    <p>Decorators</p>
+                    <p>Venues Planner</p>
+                    <p>Choreagraphers</p>
+                    <p>Designers</p>
+                    <p>Makeup Artists</p>
+                </div>
+
+                <div>
+                    <h2>Quick Links</h2><br>
+                    <p>About Us</p>
+                    <p>Careers</p>
+                    <p>Contact Us</p>
+                    <p>Privacy Policy</p>
+                    <p>Terms &</p>
+                    <p>Conditions</p>
+                </div>
+
+                <div>
+                    <h2>Newsletter</h2><br>
+                    <p>Subscribe To Get Latest</p>
+                    <p>Media Updates</p><br>
+                    <a href="whatsapp.html" class="livechat">Live Chat</a>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="love">
+            <p style="color: rgb(147, 143, 143);">Made with love by</p>
+            <p><u>thecreation.design</u></p>
+        </div>
+    </footer>
+
+    <br>
+
+    <!-- ----------------Pagenumber------------------- -->
+
+    <div class="sticky">
+
+        <div class="page">
+            <a class="left" href="about.html">‹</a>
+            <p>|</p><a class="left" href="login.html">›</a>
+        </div>
+
+    </div>
+
+
+    <br>
+
+</body>
+
+</html>

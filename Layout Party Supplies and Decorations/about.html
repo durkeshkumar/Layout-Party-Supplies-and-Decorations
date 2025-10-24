@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <title>About US</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .abt img {
+            display: block;
+            margin: auto;
+            width: 100%;
+            position: relative;
+        }
+
+        .imgtext {
+            position: absolute;
+            top: 280px;
+            right: 70px;
+
+            color: white;
+            text-align: center;
+            font-size: 40px;
+        }
+
+        .abtus {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            font-size: 20px;
+        }
+
+        .count {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 100px;
+            font-size: 25px;
+            padding: 20px;
+
+            background-color: rgb(234, 229, 229);
+        }
+
+        .dreams {
+            display: flex;
+            justify-content: center;
+            font-size: 25px;
+            gap: 100px;
+            padding: 50px;
+
+            background-color: rgb(246, 245, 245);
+            border: 2px solid black;
+            height: 500px;
+            width: 1300px;
+            margin: auto;
+        }
+
+        .view {
+            background-color: lightgrey;
+            text-align: center;
+            padding: 10px;
+            width: 230px;
+            float: right;
+            font-weight: 500;
+        }
+
+        @media (max-width: 1023px) {
+            .imgtext {
+                top: 200px;
+                right: 40px;
+                font-size: 32px;
+            }
+
+            .abtus {
+                flex-direction: column;
+                gap: 25px;
+                font-size: 18px;
+            }
+
+            .count {
+                flex-direction: column;
+                gap: 50px;
+                font-size: 22px;
+            }
+
+            .dreams {
+                flex-direction: column;
+                align-items: center;
+                gap: 50px;
+                width: 90%;
+                height: auto;
+                font-size: 22px;
+                padding: 40px 20px;
+            }
+
+            .view {
+                width: 200px;
+                float: none;
+                font-size: 18px;
+            }
+        }
+
+        @media (max-width: 767px) {
+            .imgtext {
+                top: 150px;
+                right: 10px;
+                left: 10px;
+                font-size: 24px;
+                text-align: center;
+                width: auto;
+            }
+
+            .abtus {
+                gap: 15px;
+                font-size: 16px;
+            }
+
+            .count {
+                flex-direction: column;
+                gap: 30px;
+                font-size: 18px;
+            }
+
+            .dreams {
+                gap: 30px;
+                width: 95%;
+                font-size: 18px;
+                padding: 30px 15px;
+            }
+
+            .view {
+                width: 180px;
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- -------------NavBar------------------ -->
+    <nav>
+
+        <div class="logo">
+            <img src="image/logo.png" alt="" width="190">
+        </div>
+
+        <div class="navLinks">
+
+            <a href="index.html">Home</a>
+            <a href="venue.html">Venue</a>
+            <a href="suppliers.html">Suppliers</a>
+            <a href="media.html">Media</a>
+            <a href="about.html" class="active">About</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="login.html">Login</a>
+            <a href="signup.html">Sign Up</a>
+
+        </div>
+    </nav>
+    <br>
+    <!-- ----------------------Image------------------- -->
+    <div class="abt">
+        <img src="image/image 11.png" alt="">
+    </div>
+
+    <div class="imgtext">
+        <h1>We Bring <br>dream weddings <br>to life!</h1>
+    </div>
+    <br>
+    <!-- ----------------AboutUS------------------- -->
+    <div class="abtus">
+        <div>
+            <h2>About Us</h2><br>
+            <p>Lorem ipsum dolar sit amet, consectetur adipiscing elit, sed <br>
+                do eiusmod tempor incididunt ut labore et dolore magna <br>
+                aliqua. Ut enim ad minim veniam, quis nostrud exercitation <br>
+                ullamco laboris nisi ut aliquip ex ea commodo consequat. <br>
+                Duis aute irure dolar in reprehenderit in voluptate velit esse <br>
+                cillum dolare er fugiat nulla pariatur. Excepteur sint <br>
+                occaecat upaidatat non proident, sunt in culpa qui officai <br>
+                deserujt mollit anim id est laborum. <br>
+                Lorem ipsum dolar sit amet, consectetur adipiscing elit, sed <br>
+                do eiusmod tempor incididunt ut labore et dolore magna <br>
+                aliqua. Ut enim ad minim veniam, quis nostrud exercitation <br>
+                ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+        </div>
+
+        <img src="image/image 7.png" alt="">
+    </div>
+    <br><br>
+
+    <!-- --------------count--------------------- -->
+
+    <div class="count">
+        <div>
+            <h1>10,000</h1>
+            <p>Wedding Vendors</p>
+        </div>
+
+        <div>
+            <h1>20,000</h1>
+            <p>Annual Weddings</p>
+        </div>
+
+        <div>
+            <h1>1,000</h1>
+            <p>Wedding Venues</p>
+        </div>
+
+        <div>
+            <h1>1.5 M</h1>
+            <p>Monthly Followers</p>
+        </div>
+    </div>
+    <br><br><br>
+
+    <!-- ----------------AboutUS------------------- -->
+    <div class="abtus">
+
+        <img src="image/image 8.png" alt="">
+        <div>
+            <h2>What We Offer?</h2><br>
+            <p>Lorem ipsum dolar sit amet, consectetur <br> adipiscing elit, sed
+                do eiusmod tempor <br> incididunt ut labore et dolore magna
+                aliqua. Ut <br> enim ad minim veniam, quis nostrud <br> exercitation
+                ullamco laboris nisi ut aliquip ex ea <br> commodo consequat.
+                Duis aute irure dolar in <br> reprehenderit in voluptate velit esse
+                cillum <br> dolare er fugiat nulla pariatur. Excepteur sint <br>
+                occaecat upaidatat non proident, sunt in culpa <br> qui officai
+                deserujt mollit anim id est laborum. <br>
+                Lorem ipsum dolar sit amet, consectetur <br> adipiscing elit, sed
+                do eiusmod tempor <br> incididunt ut labore et dolore magna
+                aliqua.</p>
+        </div>
+
+
+    </div>
+    <br><br><br>
+
+    <div class="abtus">
+        <div>
+            <h2>Who We Are?</h2><br>
+            <p>Lorem ipsum dolar sit amet, consectetur adipiscing elit, sed <br>
+                do eiusmod tempor incididunt ut labore et dolore magna <br>
+                aliqua. Ut enim ad minim veniam, quis nostrud exercitation <br>
+                ullamco laboris nisi ut aliquip ex ea commodo consequat. <br>
+                Duis aute irure dolar in reprehenderit in voluptate velit esse <br>
+                cillum dolare er fugiat nulla pariatur. Excepteur sint <br>
+                occaecat upaidatat non proident, sunt in culpa qui officai <br>
+                deserujt mollit anim id est laborum. <br>
+                Lorem ipsum dolar sit amet, consectetur adipiscing elit, sed <br>
+                do eiusmod tempor incididunt ut labore et dolore magna <br>
+                aliqua. Ut enim ad minim veniam, quis nostrud exercitation <br>
+                ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+        </div>
+
+        <img src="image/image 9.png" alt="">
+    </div>
+    <br><br><br>
+
+    <div class="dreams">
+
+        <img src="image/image 10.png" alt="">
+
+        <div>
+            <h2>Your Dreams, Our Dreams...</h2><br>
+            <p>We love to hear from our precious users. <br>
+                For any feedback or queries simply write <br> in to...</p>
+            <br><br><br>
+
+            <p class="view">view</p>
+        </div>
+
+
+
+    </div>
+
+    <br><br>
+    <!-- /* --------Footer------------- */ -->
+
+    <footer>
+
+        <div class="foots">
+
+            <div>
+                <a href="index.html" class="footBrand">
+                    <img src="image/footlogo.png" alt="" width="150">
+                </a>
+                <br><br><br>
+
+                <p class="media"><b>Social Media</b></p>
+
+                <div class="social">
+                    <img src="image/fb.png" alt="fb" width="20">
+                    <img src="image/twitter.png" alt="twit" width="20">
+                    <img src="image/linkin.png" alt="linkin" width="20">
+                    <img src="image/insta.png" alt="insta" width="20">
+                </div>
+            </div>
+
+            <div class="footLinks">
+
+                <div>
+                    <h2>Venues</h2><br>
+                    <p>Chennai</p>
+                    <p>Mumbai</p>
+                    <p>Dubai</p>
+                    <p>Delhi</p>
+                    <p>Madurai</p>
+                    <p>KanyaKumari</p>
+                </div>
+
+                <div>
+                    <h2>Suppliers</h2><br>
+                    <p>Photographers</p>
+                    <p>Decorators</p>
+                    <p>Venues Planner</p>
+                    <p>Choreagraphers</p>
+                    <p>Designers</p>
+                    <p>Makeup Artists</p>
+                </div>
+
+                <div>
+                    <h2>Quick Links</h2><br>
+                    <p>About Us</p>
+                    <p>Careers</p>
+                    <p>Contact Us</p>
+                    <p>Privacy Policy</p>
+                    <p>Terms &</p>
+                    <p>Conditions</p>
+                </div>
+
+                <div>
+                    <h2>Newsletter</h2><br>
+                    <p>Subscribe To Get Latest</p>
+                    <p>Media Updates</p><br>
+                    <a href="whatsapp.html" class="livechat">Live Chat</a>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="love">
+            <p style="color: rgb(147, 143, 143);">Made with love by</p>
+            <p><u>thecreation.design</u></p>
+        </div>
+    </footer>
+
+    <br>
+
+    <!-- ----------------Pagenumber------------------- -->
+
+    <div class="sticky">
+
+        <div class="page">
+            <a class="left" href="media.html">‹</a>
+            <p>|</p><a class="left" href="contact.html">›</a>
+        </div>
+
+    </div>
+
+
+    <br>
+
+</body>
+
+</html>

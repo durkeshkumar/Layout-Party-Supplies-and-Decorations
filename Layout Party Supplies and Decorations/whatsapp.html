@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhatsApp</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 70px;
+            padding: 30px;
+            margin-bottom: 150px;
+        }
+
+        .link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 60px;
+            font-size: 20px;
+        }
+
+        .green {
+            background-color: green;
+            color: white;
+            width: 180px;
+            text-align: center;
+            padding: 10px;
+            border-radius: 10px;
+
+            display: flex;
+            align-items: center;
+        }
+
+        .one img {
+            display: block;
+            margin: auto;
+        }
+
+        .chat {
+            background-color: green;
+            color: white;
+            width: 180px;
+            text-align: center;
+            padding: 10px;
+            border-radius: 10px;
+
+            display: flex;
+            align-items: center;
+            margin: auto;
+        }
+
+        .download {
+            text-align: center;
+        }
+
+        @media (max-width: 1023px) {
+            nav {
+                flex-direction: column;
+                gap: 40px;
+                margin-bottom: 100px;
+            }
+
+            .link {
+                flex-direction: column;
+                gap: 30px;
+                font-size: 18px;
+            }
+
+            .green,
+            .chat {
+                width: 150px;
+                padding: 8px;
+            }
+        }
+
+        @media (max-width: 767px) {
+            nav {
+                flex-direction: column;
+                gap: 30px;
+                padding: 20px;
+                margin-bottom: 80px;
+            }
+
+            .link {
+                flex-direction: column;
+                gap: 20px;
+                font-size: 16px;
+            }
+
+            .green,
+            .chat {
+                width: 120px;
+                padding: 6px;
+                font-size: 14px;
+            }
+
+            .one img {
+                width: 80%;
+                height: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+
+        <div class="green">
+            <img src="image/whatsapp.png" alt="" width="30">
+            <p>WhatsApp</p>
+        </div>
+
+        <div class="link">
+            <p>Features ⮟</p>
+            <p>Privacy</p>
+            <p>Help Center</p>
+            <p>Blog</p>
+            <p>For Business</p>
+            <p>Apps</p>
+
+        </div>
+
+        <div class="green">
+            <p class="green">Download</p>
+        </div>
+
+    </nav>
+
+    <a class="one" href="index.html">
+        <img src="image/logo.png" alt="" width="300">
+    </a>
+
+    <br><br><br>
+
+    <div class="chat">
+        <p>Continue WIth Chat</p>
+    </div>
+
+    <br><br><br>
+    <div class="download">
+        <p><b>Don't have WhatsApp Yet ?</b></p>
+        <br>
+        <P style="color: rgb(28, 164, 217);">Download</P>
+    </div>
+
+    <br>
+
+    <!-- ----------------Pagenumber------------------- -->
+
+    <div class="sticky">
+
+        <div class="page">
+            <a class="left" href="suppliers.html">‹</a>
+            <p>|</p><a class="left" href="media.html">›</a>
+        </div>
+
+    </div>
+
+
+    <br>
+
+    <br><br><br><br><br>
+</body>
+
+</html>

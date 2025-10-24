@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <title>Suppliers</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .abt img {
+            display: block;
+            margin: auto;
+            width: 100%;
+            position: relative;
+        }
+
+        .imgtext {
+            position: absolute;
+            top: 400px;
+            right: 450px;
+
+            color: white;
+            text-align: center;
+            font-size: 40px;
+        }
+
+        @media (max-width: 1023px) {
+            .imgtext {
+                top: 300px;
+                right: 250px;
+                font-size: 32px;
+            }
+        }
+
+        @media (max-width: 767px) {
+            .imgtext {
+                top: 200px;
+                right: 50px;
+                font-size: 24px;
+                width: 80%;
+                left: 10%;
+                text-align: center;
+            }
+        }
+
+        /* ----------supplier--------------- */
+
+        .supplier {
+            font-size: 20px;
+            margin-left: 70px;
+        }
+
+        @media (max-width: 1023px) {
+            .supplier {
+                font-size: 18px;
+                margin-left: 40px;
+            }
+        }
+
+        @media (max-width: 767px) {
+            .supplier {
+                font-size: 16px;
+                margin-left: 20px;
+                text-align: center;
+            }
+        }
+
+        /* ----------Media--------------- */
+
+        .media {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 600px;
+            font-size: 20px;
+            margin-right: 70px;
+        }
+
+        .media2 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 860px;
+            font-size: 20px;
+            margin-right: 70px;
+        }
+
+        .media3 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 700px;
+            font-size: 20px;
+            margin-right: 70px;
+        }
+
+        @media (max-width: 1023px) {
+            .media {
+                gap: 300px;
+            }
+
+            .media2 {
+                gap: 400px;
+            }
+
+            .media3 {
+                gap: 350px;
+            }
+        }
+
+        @media (max-width: 767px) {
+
+            .media,
+            .media2,
+            .media3 {
+                flex-direction: column;
+                gap: 20px;
+                margin-right: 0;
+                text-align: center;
+            }
+        }
+
+        /* ---------servicesFlx------------- */
+
+        .servicesFlx {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 150px;
+            margin-left: 150px;
+            text-align: center;
+            font-size: 25px;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+
+        .service img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+        }
+
+        @media (max-width: 1023px) {
+            .servicesFlx {
+                gap: 100px;
+                margin-left: 80px;
+                font-size: 22px;
+            }
+
+            .service img {
+                width: 150px;
+                height: 150px;
+            }
+        }
+
+        @media (max-width: 767px) {
+            .servicesFlx {
+                flex-direction: column;
+                gap: 40px;
+                margin-left: 0;
+                font-size: 20px;
+            }
+
+            .service img {
+                width: 120px;
+                height: 120px;
+            }
+        }
+
+        /* ------------card------------------ */
+
+        .cardFlx {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 45px;
+        }
+
+        .card img {
+            width: 350px;
+            height: 350px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+
+        .card {
+            font-size: 25px;
+        }
+
+        .star {
+            display: flex;
+            gap: 10px;
+            font-size: 30px;
+        }
+
+        .rating {
+            color: rgb(151, 149, 149);
+            font-weight: bold;
+        }
+
+        @media (max-width: 1023px) {
+            .card img {
+                width: 280px;
+                height: 280px;
+            }
+
+            .card {
+                font-size: 22px;
+            }
+
+            .star {
+                gap: 8px;
+                font-size: 25px;
+            }
+
+            .rating {
+                font-size: 18px;
+            }
+        }
+
+        @media (max-width: 767px) {
+            .card img {
+                width: 200px;
+                height: 200px;
+            }
+
+            .card {
+                font-size: 18px;
+                text-align: center;
+            }
+
+            .star {
+                gap: 6px;
+                font-size: 20px;
+            }
+
+            .rating {
+                font-size: 16px;
+            }
+        }
+
+        /* * -----------page number------------------ */
+        .numberFlx {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .numbs {
+            /* background-color: lightgrey; */
+            border-radius: 10px;
+            width: 40px;
+            border: 1px solid lightgrey;
+
+        }
+
+        @media (max-width: 1023px) {
+            .numberFlx {
+                gap: 15px;
+            }
+
+            .numbs {
+                width: 35px;
+                font-size: 15px;
+            }
+        }
+
+        @media (max-width: 767px) {
+            .numberFlx {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .numbs {
+                width: 50px;
+                font-size: 14px;
+            }
+        }
+
+        /* --------------------------- */
+        .dreams {
+            display: flex;
+            justify-content: center;
+            font-size: 25px;
+            gap: 100px;
+            padding: 50px;
+
+            background-color: rgb(246, 245, 245);
+            border: 2px solid black;
+            height: 500px;
+            width: 1300px;
+            margin: auto;
+        }
+
+        .view {
+            background-color: lightgrey;
+            text-align: center;
+            padding: 10px;
+            width: 230px;
+            float: right;
+            font-weight: 500;
+        }
+
+        @media (max-width: 1023px) {
+            .dreams {
+                flex-direction: column;
+                align-items: center;
+                gap: 50px;
+                width: 90%;
+                height: auto;
+                font-size: 22px;
+                padding: 40px 20px;
+            }
+
+            .view {
+                width: 200px;
+                float: none;
+                font-size: 18px;
+            }
+        }
+
+        @media (max-width: 767px) {
+            .dreams {
+                flex-direction: column;
+                align-items: center;
+                gap: 30px;
+                width: 95%;
+                font-size: 18px;
+                padding: 30px 15px;
+            }
+
+            .view {
+                width: 180px;
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- -------------NavBar------------------ -->
+    <nav>
+
+        <div class="logo">
+            <img src="image/logo.png" alt="" width="190">
+        </div>
+
+        <div class="navLinks">
+
+            <a href="index.html">Home</a>
+            <a href="venue.html">Venue</a>
+            <a href="suppliers.html" class="active">Suppliers</a>
+            <a href="media.html">Media</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="login.html">Login</a>
+            <a href="signup.html">Sign Up</a>
+
+        </div>
+    </nav>
+    <br>
+    <!-- ----------------------Image------------------- -->
+    <div class="abt">
+        <img src="image/image 14.png" alt="">
+    </div>
+
+    <div class="imgtext">
+        <h1>Our Suppliers</h1>
+    </div>
+    <br>
+
+    <!-- ----------------supplier------------------- -->
+
+    <div class="supplier">
+        <h2>Suppliers Categories</h2>
+    </div>
+    <br><br>
+
+    <!-- ----------------serivices------------------- -->
+    <div class="servicesFlx">
+
+        <div class="service">
+            <img src="image/photo.png" alt="photographer"><br>
+            <p>PHOTOGRAPHER / <br>
+                VIDEOGRAPHER</p>
+        </div>
+
+        <div class="service">
+            <img src="image/image 7.png" alt="photographer"><br><br>
+            <p>DECORATORS</p>
+        </div>
+
+        <div class="service">
+            <img src="image/venue.png" alt="photographer"><br><br>
+            <p>VENUE PLANNERS</p>
+        </div>
+
+        <div class="service">
+            <img src="image/choreo.png" alt="photographer"><br><br>
+            <p>CHOREOGRAPHERS</p>
+        </div>
+
+        <div class="service">
+            <img src="image/makeup.png" alt="photographer"><br><br>
+            <p>MAKEUP ARTIST</p>
+        </div>
+
+        <div class="service">
+            <img src="image/bar.png" alt="photographer"><br><br>
+            <p>BAR SERVICES</p>
+        </div>
+
+        <div class="service">
+            <img src="image/design.png" alt="photographer"><br><br>
+            <p>DESIGNERS</p>
+        </div>
+
+
+    </div>
+
+    <br><br><br>
+
+
+    <!-- ----------------1.Media------------------- -->
+
+    <div class="media">
+        <h2>Popular Photographers / Videographers</h2>
+        <p>View All(22)</p>
+    </div>
+    <br><br>
+
+    <!-- 1 -->
+    <div class="cardFlx">
+        <div class="card">
+
+            <img src="image/videog.png" alt=""><br>
+            <p>UIO Videos</p>
+            <p><b>Chennai</b></p>
+
+            <div class="star">
+                <p>★★★★★</p>
+                <p class="rating">5 (22)</p>
+            </div>
+        </div>
+
+
+        <!-- 2 -->
+
+        <div class="card">
+
+            <img src="image/videowomen1.png" alt=""><br>
+            <p>QWE Videos</p>
+            <p><b>Chennai</b></p>
+
+            <div class="star">
+                <p>★★★★★</p>
+                <p class="rating">5 (22)</p>
+            </div>
+        </div>
+
+
+        <!-- 3 -->
+
+        <div class="card">
+
+            <img src="image/videowomen2.png" alt=""><br>
+            <p>XYZ Videos</p>
+            <p><b>Chennai</b></p>
+
+            <div class="star">
+                <p>★★★★★</p>
+                <p class="rating">5 (22)</p>
+            </div>
+        </div>
+
+
+        <!-- 4 -->
+
+        <div class="card">
+
+            <img src="image/videowomen3.png" alt=""><br>
+            <p>ABC Videos</p>
+            <p><b>Chennai</b></p>
+
+            <div class="star">
+                <p>★★★★★</p>
+                <p class="rating">5 (22)</p>
+            </div>
+        </div>
+    </div>
+    <br><br>
+    <!-- ----------------Pagenumber------------------- -->
+
+
+    <div class="numberFlx">
+
+        <img class="numbs" style="background-color: rgb(204, 213, 222);" src="image/previous.png" alt="">
+        <img class="numbs" style="background-color: rgb(246, 244, 244);" src="image/one.png" alt="">
+        <img class="numbs" src="image/two.png" alt="">
+        <img class="numbs" src="image/three.png" alt="">
+        <img class="numbs" style="background-color: rgb(204, 213, 222);" src="image/next.png" alt="">
+
+    </div>
+    <br><br><br>
+
+    <!-- ----------------2.Media------------------- -->
+
+    <div class="media2">
+        <h2>Trending Designers</h2>
+        <p>View All(22)</p>
+    </div>
+    <br><br>
+
+    <!-- 1 -->
+    <div class="cardFlx">
+        <div class="card">
+
+            <img src="image/Rectangle 6.png" alt=""><br>
+            <p>RTY Designers</p>
+            <p><b>Chennai</b></p>
+
+            <div class="star">
+                <p>★★★★★</p>
+                <p class="rating">5 (22)</p>
+            </div>
+        </div>
+
+
+        <!-- 2 -->
+
+        <div class="card">
+
+            <img src="image/Rectangle 6-1.png" alt=""><br>
+            <p>WER Designers</p>
+            <p><b>Chennai</b></p>
+
+            <div class="star">
+                <p>★★★★★</p>
+                <p class="rating">5 (22)</p>
+            </div>
+        </div>
+
+
+        <!-- 3 -->
+
+        <div class="card">
+
+            <img src="image/Rectangle 6-2.png" alt=""><br>
+            <p>SDF Designers</p>
+            <p><b>Chennai</b></p>
+
+            <div class="star">
+                <p>★★★★★</p>
+                <p class="rating">5 (22)</p>
+            </div>
+        </div>
+
+
+        <!-- 4 -->
+
+        <div class="card">
+
+            <img src="image/Rectangle 6-3.png" alt=""><br>
+            <p>ASV Designers</p>
+            <p><b>Chennai</b></p>
+
+            <div class="star">
+                <p>★★★★★</p>
+                <p class="rating">5 (22)</p>
+            </div>
+        </div>
+    </div>
+    <br><br>
+    <!-- ----------------Pagenumber------------------- -->
+
+
+    <div class="numberFlx">
+
+        <img class="numbs" style="background-color: rgb(204, 213, 222);" src="image/previous.png" alt="">
+        <img class="numbs" style="background-color: rgb(246, 244, 244);" src="image/one.png" alt="">
+        <img class="numbs" src="image/two.png" alt="">
+        <img class="numbs" src="image/three.png" alt="">
+        <img class="numbs" style="background-color: rgb(204, 213, 222);" src="image/next.png" alt="">
+
+    </div>
+
+    <br><br><br>
+
+    <!-- ----------------3.Media------------------- -->
+
+    <div class="media3">
+        <h2>Trending Choreographers</h2>
+        <p>View All(22)</p>
+    </div>
+    <br><br>
+
+    <!-- 1 -->
+    <div class="cardFlx">
+        <div class="card">
+
+            <img src="image/Rectangle 7.png" alt=""><br>
+            <p>MNO Dancers</p>
+            <p><b>Chennai</b></p>
+
+            <div class="star">
+                <p>★★★★★</p>
+                <p class="rating">5 (22)</p>
+            </div>
+        </div>
+
+
+        <!-- 2 -->
+
+        <div class="card">
+
+            <img src="image/Rectangle 7-1.png" alt=""><br>
+            <p>BHY Dancers</p>
+            <p><b>Chennai</b></p>
+
+            <div class="star">
+                <p>★★★★★</p>
+                <p class="rating">5 (22)</p>
+            </div>
+        </div>
+
+
+        <!-- 3 -->
+
+        <div class="card">
+
+            <img src="image/Rectangle 7-2.png" alt=""><br>
+            <p>WDR Dancers</p>
+            <p><b>Chennai</b></p>
+
+            <div class="star">
+                <p>★★★★★</p>
+                <p class="rating">5 (22)</p>
+            </div>
+        </div>
+
+
+        <!-- 4 -->
+
+        <div class="card">
+
+            <img src="image/Rectangle 7-3.png" alt=""><br>
+            <p>PQR Dancers</p>
+            <p><b>Chennai</b></p>
+
+            <div class="star">
+                <p>★★★★★</p>
+                <p class="rating">5 (22)</p>
+            </div>
+        </div>
+    </div>
+    <br><br>
+    <!-- ----------------Pagenumber------------------- -->
+
+
+    <div class="numberFlx">
+
+        <img class="numbs" style="background-color: rgb(204, 213, 222);" src="image/previous.png" alt="">
+        <img class="numbs" style="background-color: rgb(246, 244, 244);" src="image/one.png" alt="">
+        <img class="numbs" src="image/two.png" alt="">
+        <img class="numbs" src="image/three.png" alt="">
+        <img class="numbs" style="background-color: rgb(204, 213, 222);" src="image/next.png" alt="">
+
+    </div>
+
+
+    <!-- ----------------AboutUS------------------- -->
+    <br><br>
+
+    <div class="dreams">
+
+        <img src="image/image 15 (1).png" alt="">
+
+        <div>
+            <h2>Your Dreams, Our Dreams...</h2><br>
+            <p>We love to hear from our precious users. <br>
+                For any feedback or queries simply write <br> in to...</p>
+            <br><br><br>
+
+            <p class="view">view</p>
+        </div>
+
+
+
+    </div>
+
+    <br><br>
+    <!-- /* --------Footer------------- */ -->
+
+    <footer>
+
+        <div class="foots">
+
+            <div>
+                <a href="index.html" class="footBrand">
+                    <img src="image/footlogo.png" alt="" width="150">
+                </a>
+                <br><br><br>
+
+                <p class="media"><b>Social Media</b></p>
+
+                <div class="social">
+                    <img src="image/fb.png" alt="fb" width="20">
+                    <img src="image/twitter.png" alt="twit" width="20">
+                    <img src="image/linkin.png" alt="linkin" width="20">
+                    <img src="image/insta.png" alt="insta" width="20">
+                </div>
+            </div>
+
+            <div class="footLinks">
+
+                <div>
+                    <h2>Venues</h2><br>
+                    <p>Chennai</p>
+                    <p>Mumbai</p>
+                    <p>Dubai</p>
+                    <p>Delhi</p>
+                    <p>Madurai</p>
+                    <p>KanyaKumari</p>
+                </div>
+
+                <div>
+                    <h2>Suppliers</h2><br>
+                    <p>Photographers</p>
+                    <p>Decorators</p>
+                    <p>Venues Planner</p>
+                    <p>Choreagraphers</p>
+                    <p>Designers</p>
+                    <p>Makeup Artists</p>
+                </div>
+
+                <div>
+                    <h2>Quick Links</h2><br>
+                    <p>About Us</p>
+                    <p>Careers</p>
+                    <p>Contact Us</p>
+                    <p>Privacy Policy</p>
+                    <p>Terms &</p>
+                    <p>Conditions</p>
+                </div>
+
+                <div>
+                    <h2>Newsletter</h2><br>
+                    <p>Subscribe To Get Latest</p>
+                    <p>Media Updates</p><br>
+                    <a href="whatsapp.html" class="livechat">Live Chat</a>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="love">
+            <p style="color: rgb(147, 143, 143);">Made with love by</p>
+            <p><u>thecreation.design</u></p>
+        </div>
+    </footer>
+
+    <br>
+
+    <!-- ----------------Pagenumber------------------- -->
+
+    <div class="sticky">
+
+        <div class="page">
+            <a class="left" href="venue.html">‹</a>
+            <p>|</p><a class="left" href="whatsapp.html">›</a>
+        </div>
+
+    </div>
+
+
+    <br>
+
+</body>
+
+</html>
